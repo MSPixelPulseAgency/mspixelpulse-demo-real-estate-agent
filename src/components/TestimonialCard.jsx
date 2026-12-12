@@ -13,7 +13,7 @@ export default function TestimonialCard({ testimonial }) {
       <Quote size={30} />
       <p>“{testimonial.quote}”</p>
       <strong>{testimonial.name}</strong>
-      <span>{testimonial.category}</span>
+      <span>{testimonial.category} · Sample content, not a real client review</span>
     </motion.article>
   );
 }

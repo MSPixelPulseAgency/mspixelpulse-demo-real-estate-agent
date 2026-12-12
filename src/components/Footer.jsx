@@ -37,6 +37,12 @@ export default function Footer() {
           clients should speak with licensed professionals. Property listings shown are demo examples only
           and do not represent real available properties.
         </p>
+        <p>
+          <span>
+            Concept website by <a style={{ display: 'inline', margin: 0, textDecoration: 'underline' }} href="https://mspixelpulse.com/projects/ms-pixelpulse-realty-group">MSPixelPulse</a>.{' '}
+            <a style={{ display: 'inline', margin: 0, textDecoration: 'underline' }} href="https://mspixelpulse.com/free-website-demo?industry=real-estate&utm_source=demo&utm_medium=referral&utm_campaign=real-estate-demo">Request a free website demo</a>
+          </span>
+        </p>
       </div>
     </footer>
   );
