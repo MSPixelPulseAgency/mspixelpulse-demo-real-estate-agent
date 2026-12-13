@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { ArrowUpDown, ListFilter, Map } from 'lucide-react';
-import { listings as allListings } from '../data/listingsData.js';
+import { cities, listings as allListings } from '../data/listingsData.js';
 import SearchBar, { defaultFilters } from './SearchBar.jsx';
 import FilterDrawer from './FilterDrawer.jsx';
 import ListingCard from './ListingCard.jsx';
@@ -72,8 +72,9 @@ export default function PropertySearch({ mode = 'full', initialFilters = {} }) {
   const runSearch = () => {
     if (mode === 'full' || mode === 'preview') return;
     const params = new URLSearchParams();
-    if (filters.city) params.set('city', filters.city);
-    if (filters.keyword) params.set('q', filters.keyword);
+    const matchedCity = cities.find((city) => city.toLowerCase() === filters.keyword.trim().toLowerCase());
+    if (filters.city || matchedCity) params.set('city', filters.city || matchedCity);
+    if (filters.keyword && !matchedCity) params.set('q', filters.keyword);
     if (filters.propertyType) params.set('type', filters.propertyType);
     if (filters.price) params.set('price', filters.price);
     if (filters.beds) params.set('beds', filters.beds);
