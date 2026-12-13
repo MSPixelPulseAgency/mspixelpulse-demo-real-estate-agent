@@ -213,7 +213,7 @@ export const listings = [
     propertyType: 'Condo',
     status: 'Available Demo',
     image:
-      'https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=1200&q=82',
+      gallery.condo,
     images: [gallery.condo, gallery.living, gallery.kitchen],
     alt: 'Lakeside condo interior for a fictional Oakville listing',
     tags: ['Waterfront', 'Condo', 'Luxury homes'],

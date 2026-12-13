@@ -312,7 +312,7 @@ input:focus, select:focus, textarea:focus { border-color: rgba(200, 107, 74, 0.5
 }
 .compact-tags span { font-size: 0.76rem; padding: 7px 9px; }
 .card-actions { display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
-.text-link { display: inline-flex; align-items: center; gap: 7px; color: var(--terracotta); font-weight: 900; }
+.text-link { display: inline-flex; align-items: center; min-height: 24px; gap: 7px; color: var(--terracotta); font-weight: 900; }
 
 .map-preview {
   position: sticky;
@@ -354,8 +354,8 @@ input:focus, select:focus, textarea:focus { border-color: rgba(200, 107, 74, 0.5
 .map-preview p { padding: 16px; margin: 0; font-size: 0.92rem; }
 @keyframes pinPulse { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
 
-.drawer-shell { position: fixed; inset: 0; z-index: 100; pointer-events: none; }
-.drawer-shell.open { pointer-events: auto; }
+.drawer-shell { position: fixed; inset: 0; z-index: 100; pointer-events: none; overflow: hidden; visibility: hidden; transition: visibility 0s linear 0.24s; }
+.drawer-shell.open { pointer-events: auto; visibility: visible; transition-delay: 0s; }
 .drawer-backdrop { position: absolute; inset: 0; border: 0; background: rgba(14, 27, 42, 0); transition: background 0.22s ease; }
 .drawer-shell.open .drawer-backdrop { background: rgba(14, 27, 42, 0.42); }
 .filter-drawer {

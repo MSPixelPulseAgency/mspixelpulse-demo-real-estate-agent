@@ -91,7 +91,7 @@ export default function PropertySearch({ mode = 'full', initialFilters = {} }) {
         <div className="toolbar-actions">
           <label className="sort-control">
             <ArrowUpDown size={16} />
-            <select value={sort} onChange={(event) => setSort(event.target.value)}>
+            <select value={sort} onChange={(event) => setSort(event.target.value)} aria-label="Sort listings">
               {['Recommended', 'Newest', 'Price Low to High', 'Price High to Low', 'Most Bedrooms'].map((option) => <option key={option}>{option}</option>)}
             </select>
           </label>
