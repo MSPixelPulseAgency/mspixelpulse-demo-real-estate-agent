@@ -30,9 +30,9 @@ export default function SearchBar({ filters, onChange, onSearch, onOpenFilters, 
   return (
     <div className={`search-panel ${compact ? 'compact' : ''}`}>
       {!compact && (
-        <div className="search-tabs" role="tablist" aria-label="Search intent">
+        <div className="search-tabs" role="group" aria-label="Search intent">
           {tabs.map((tab) => (
-            <button className={filters.intent === tab ? 'active' : ''} type="button" key={tab} onClick={() => onChange('intent', tab)}>
+            <button className={filters.intent === tab ? 'active' : ''} type="button" key={tab} aria-pressed={filters.intent === tab} onClick={() => onChange('intent', tab)}>
               {tab}
             </button>
           ))}

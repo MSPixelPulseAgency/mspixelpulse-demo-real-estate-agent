@@ -85,7 +85,7 @@ export const neighborhoods = [
     average: 'Demo placeholder neighborhood copy only.',
     tags: ['Condos', 'Commuters', 'Families'],
     image:
-      'https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=900&q=80',
+      'https://images.unsplash.com/photo-1600607688066-890987f18a86?auto=format&fit=crop&w=900&q=80',
   },
   {
     city: 'Etobicoke',
